@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>ACTUALITY. | Pure news beyond the noise.</title>
+    <meta name="title" content="ACTUALITY. | Pure news beyond the noise." />
+    <meta name="description" content="One story, once a day. No noise. ACTUALITY is an independent daily newspaper focused on clarity, depth, and essential global reporting." />
+    <meta name="keywords" content="news, journalism, minimalist news, slow news, daily briefing, actuality" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22black%22/><text x=%2250%22 y=%2250%22 fill=%22white%22 font-family=%22sans-serif%22 font-weight=%22900%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.35em%22>A.</text></svg>">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.actuality.com/" />
+    <meta property="og:title" content="ACTUALITY. | Pure news beyond the noise." />
+    <meta property="og:description" content="One story, once a day. No noise. ACTUALITY is an independent daily newspaper focused on clarity, depth, and essential global reporting." />
+    <meta property="og:image" content="https://ui-avatars.com/api/?name=A.&background=000000&color=ffffff&size=512&font-size=0.5" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.actuality.com/" />
+    <meta property="twitter:title" content="ACTUALITY. | Pure news beyond the noise." />
+    <meta property="twitter:description" content="One story, once a day. No noise. ACTUALITY is an independent daily newspaper focused on clarity, depth, and essential global reporting." />
+    <meta property="twitter:image" content="https://ui-avatars.com/api/?name=A.&background=000000&color=ffffff&size=512&font-size=0.5" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+            },
+            colors: {
+              brand: {
+                black: '#000000',
+                white: '#FFFFFF',
+                charcoal: '#1A1A1A',
+                accent: '#0F172A', 
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.8s ease-out',
+              'fade-in-down': 'fadeInDown 0.5s ease-out',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              fadeInDown: {
+                '0%': { opacity: '0', transform: 'translateY(-10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-white text-black antialiased selection:bg-black selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
